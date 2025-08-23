@@ -163,7 +163,7 @@ class ProductoController extends BaseController
 
         $producto->update($id, $datos);
 
-        // CORRECCIÓN: Usar session() en lugar de ->with()
+        
         session()->setFlashdata('success', 'Producto actualizado correctamente');
         return redirect()->to(base_url('productos'));
     }
@@ -186,7 +186,7 @@ class ProductoController extends BaseController
         
         $producto->where('productoId', $id)->delete($id);
 
-        // CORRECCIÓN: Usar session() en lugar de ->with()
+
         session()->setFlashdata('success', 'Producto eliminado correctamente');
         return redirect()->to(base_url('productos'));
     }
