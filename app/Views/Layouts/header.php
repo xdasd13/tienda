@@ -26,7 +26,7 @@
             <a class="nav-link" href="<?= base_url("productos"); ?>">Productos</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="<?= base_url("reportes"); ?>">Reportes</a>
+            <a class="nav-link"  href="<?= base_url('reportes') ?>">Reportes</a>
           </li>
         </ul>
       </div>
