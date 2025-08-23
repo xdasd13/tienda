@@ -1,5 +1,5 @@
 -- Crear base de datos
-
+DROP DATABASE IF EXISTS tiendaCatalogo;
 CREATE DATABASE tiendaCatalogo;
 USE tiendaCatalogo;
 
@@ -75,8 +75,12 @@ INSERT INTO marcas (nombre, descripcion) VALUES
 ('Samsung', 'Marca líder en tecnología electrónica.'),
 ('Nike', 'Marca reconocida de ropa y calzado deportivo.'),
 ('LG', 'Marca de electrodomésticos y productos electrónicos.'),
-('Adidas', 'Marca internacional de ropa deportiva.');
-
+('Adidas', 'Marca internacional de ropa deportiva.'),
+('Sony', 'Empresa de electrónica y entretenimiento.'),
+('Apple', 'Empresa de tecnología y electrónica de consumo.'),
+('KAZ-HOGAR', 'Marca de muebles y decoración para el hogar.'),
+('FurnitureCo', 'Marca de muebles y decoración para el hogar.'),
+('MADESA', 'Marca de mueblespara el hogar.');
 SELECT * FROM marcas;
 
 -- Insertar productos
